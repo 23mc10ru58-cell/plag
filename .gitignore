@@ -1,0 +1,63 @@
+# -----------------------------
+# Python cache files
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+venv/
+env/
+.venv/
+ENV/
+
+# -----------------------------
+# Flask / FastAPI temp files
+# -----------------------------
+instance/
+*.log
+
+# -----------------------------
+# Uploaded user files (VERY IMPORTANT)
+# -----------------------------
+uploads/
+
+# -----------------------------
+# Generated plagiarism reports
+# -----------------------------
+reports/
+
+# -----------------------------
+# OS junk files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# IDE files
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# Testing / coverage
+# -----------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------------
+# Build files
+# -----------------------------
+dist/
+build/
+*.egg-info/
+
+# -----------------------------
+# Environment variables (if you add later)
+# -----------------------------
+.env
